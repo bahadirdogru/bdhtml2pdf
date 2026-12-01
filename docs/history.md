@@ -163,7 +163,7 @@ ICU4X fork (unicode-org/icu4x#8780) until a release has it.
 
 ### 2026-11-23 · `1fe33a9` TODO: Chromium pixel-snaps boxes in print too; next is the RTL page edge
 
-### 2026-11-23 · `c287d2f` Draw running elements from an inline <style> once
+### 2026-11-23 · `c287d2f` Draw running elements from an inline &lt;style> once
 
 ```text
 fulgur 65bb78cc takes running elements out of the body when their
@@ -276,7 +276,7 @@ anything. It now uses Comfortaa through @font-face.
 
 ### 2026-11-22 · `5c5850f` Note the fulgur PDF/UA issue and PR items
 
-### 2026-11-22 · `915ec90` Add --pdf-ua for accessible PDF/UA-1 output
+### 2026-11-22 · `915ec90` Add \--pdf-ua for accessible PDF/UA-1 output
 
 ```text
 fulgur now tags every piece of page content for PDF/UA: text in
@@ -292,7 +292,7 @@ and 2a. The newsletter sample's first heading is now an h2 with the
 same look, and the Chinese sample's chart has a text alternative.
 ```
 
-### 2026-11-22 · `01556bb` Name WeasyPrint's --allowed-protocols in security.md
+### 2026-11-22 · `01556bb` Name WeasyPrint's \--allowed-protocols in security.md
 
 ### 2026-11-22 · `7971af3` Add WeasyPrint to the security suite
 
@@ -377,7 +377,7 @@ project's documentation and our measurements. The roadmap plans PDF/UA,
 PDF/X-4, PDF/VT, PDF/A-3 embedded files and PDF/A-4.
 ```
 
-### 2026-11-21 · `434144f` Add --pdf-a, and settle Canvas 2D and the header/footer flags
+### 2026-11-21 · `434144f` Add \--pdf-a, and settle Canvas 2D and the header/footer flags
 
 ```text
 --pdf-a 1b|2b|2u|3b|3u writes a PDF/A file for archiving, through fulgur's
@@ -434,7 +434,7 @@ bdhtml2pdf prints it, side by side; scripts/site.sh renders both when
 Chromium is installed and records its version.
 ```
 
-### 2026-11-21 · `c729cc2` Break lines at a <br> inside a flex item
+### 2026-11-21 · `c729cc2` Break lines at a &lt;br> inside a flex item
 
 ```text
 The Blitz pin brings a <br> after text into the text's anonymous flex
@@ -587,7 +587,7 @@ docs/benchmarks/2026-11-20.md is the bdhtml2pdf rerun; the README, the site
 and the roadmap use its numbers.
 ```
 
-### 2026-11-20 · `add265f` Apply --zoom to PDF output and default to Arial
+### 2026-11-20 · `add265f` Apply \--zoom to PDF output and default to Arial
 
 ```text
 --zoom now scales PDF output as in wkhtmltopdf: the page is laid out

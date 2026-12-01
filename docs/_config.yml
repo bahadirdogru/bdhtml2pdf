@@ -1,0 +1,54 @@
+# The website, built by GitHub Pages (Jekyll) from docs/.
+# index.html is the home page; the Markdown files become documentation pages
+# and stay readable on GitHub. samples/ and showcase/ are bdhtml2pdf's own
+# input and output files: they have no front matter and are copied as they are.
+title: bdhtml2pdf
+short_title: bdhtml2pdf
+description: A modern successor to wkhtmltopdf. Modern JavaScript and CSS, vector PDF, one small Rust process.
+url: https://bdhtml2pdf.bahadirdogru.com
+baseurl: ""
+lang: en
+key: bdhtml2pdf
+hue: 242
+repo: https://github.com/bahadirdogru/bdhtml2pdf
+license_name: AGPL-3.0
+license_url: https://github.com/bahadirdogru/bdhtml2pdf/blob/main/LICENSE
+footer_note: bdhtml2pdf is free software under the GNU AGPL, version 3 or later. This site uses no cookies, trackers or third-party requests.
+favicon: /favicon.svg
+apple_touch_icon: /assets/apple-touch-icon.png
+og_image: /assets/og.png
+csp: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+extra_css:
+  - /assets/css/site.css
+docs_source: https://github.com/bahadirdogru/bdhtml2pdf/edit/main/docs/
+nav:
+  - { title: Quick start, url: "/#quick-start" }
+  - { title: Samples, url: "/#samples" }
+  - { title: Results, url: "/#results" }
+  - { title: Install, url: "/#install" }
+  - { title: Docs, url: /why.html }
+ui:
+  search: "Search the docs  ( / )"
+  search_label: Search
+  empty: No results.
+  copy: Copy
+  copied: Copied
+  skip: Skip to content
+  menu: Menu
+  theme: Toggle theme
+  projects: Projects
+  main_nav: Main
+  toc: On this page
+  edit: Edit on GitHub
+  pager: Pagination
+  prev: Previous
+  next: Next
+
+# As on GitHub: a line break in a paragraph is not a <br>.
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: docs }

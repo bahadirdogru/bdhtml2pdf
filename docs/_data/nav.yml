@@ -1,0 +1,25 @@
+# Sidebar of the documentation pages. url must equal the page's address.
+- title: Overview
+  items:
+    - { title: Why bdhtml2pdf exists, url: /why.html }
+    - { title: Architecture, url: /architecture.html }
+- title: Quality
+  items:
+    - { title: Test suites, url: /testing.html }
+    - { title: Security, url: /security.html }
+    - { title: Benchmarks, url: /benchmarks/ }
+- title: Benchmark results
+  collapsed: true
+  items:
+    - { title: "1.0.0, 24 Nov", url: /benchmarks/2026-11-24-i7-12800h-1.0.0.html }
+    - { title: "0.1.3, 24 Nov", url: /benchmarks/2026-11-24-i7-12800h.html }
+    - { title: "0.1.2, 23 Nov", url: /benchmarks/2026-11-23-i7-12800h.html }
+    - { title: "0.1.1, 22 Nov (i7-6700)", url: /benchmarks/2026-11-22.html }
+    - { title: "0.1.1, 22 Nov (i7-12800H)", url: /benchmarks/2026-11-22-i7-12800h.html }
+    - { title: "0.1.0, 20 Nov", url: /benchmarks/2026-11-20.html }
+    - { title: "0.1.0, 19 Nov", url: /benchmarks/2026-11-19.html }
+- title: Project
+  items:
+    - { title: Goals and roadmap, url: /roadmap.html }
+    - { title: Research notes, url: /research.html }
+    - { title: Development history, url: /history.html }

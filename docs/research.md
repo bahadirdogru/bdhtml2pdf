@@ -13,6 +13,7 @@ size and memory figures below are the projects' own claims.
 ## Goal
 
 A modern successor to wkhtmltopdf:
+
 - one binary, one process, low memory;
 - vector PDF;
 - JavaScript support;

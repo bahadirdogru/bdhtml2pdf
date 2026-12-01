@@ -76,8 +76,9 @@ Then:
 
 1. Add a short **"Changes since the previous release"** section at the top of
    the new file: what improved, what regressed, and why.
-2. Add the file to the table above and update the headline table in the
-   top-level README.
+2. Add the file to the table above and to the website's sidebar and sitemap
+   (`docs/_data/nav.yml`, `docs/sitemap.xml`), and update the headline table
+   in the top-level README.
 3. A regression in a correctness check or a new security finding blocks the
    release, or is listed under *Known issues* in the README with an issue link.
 4. Set `version` in `Cargo.toml` (and the README status badge), run
@@ -85,7 +86,7 @@ Then:
    Make sure `.github/upstream.env` pins the fulgur and Blitz commits that
    were measured (`scripts/upstream.sh pin`).
 5. Tag and push: `git tag vX.Y.Z && git push origin vX.Y.Z`. The
-   [release workflow](../../.github/workflows/release.yml) checks that the
+   [release workflow](https://github.com/bahadirdogru/bdhtml2pdf/blob/main/.github/workflows/release.yml) checks that the
    tag matches `Cargo.toml`, builds Linux (x86_64, aarch64, on Debian 12),
    macOS (Apple silicon) and Windows (x86_64) binaries, and opens a **draft**
    release with them and their SHA-256 sums. 0.x versions are marked as
