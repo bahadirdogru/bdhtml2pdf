@@ -6,7 +6,7 @@
 A modern successor to wkhtmltopdf. No Chromium, no WebKit, no Qt.
 
 [![CI](https://github.com/bahadirdogru/bdhtml2pdf/actions/workflows/ci.yml/badge.svg)](https://github.com/bahadirdogru/bdhtml2pdf/actions/workflows/ci.yml)
-[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
+[![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue)](LICENSE)
 [![Rust 1.92+](https://img.shields.io/badge/rust-1.92%2B-orange)](#building)
 [![Release: 1.0.0](https://img.shields.io/badge/release-1.0.0-brightgreen)](https://github.com/bahadirdogru/bdhtml2pdf/releases)
 [![Security suite: 16/16](https://img.shields.io/badge/security%20suite-16%2F16-brightgreen)](docs/security.md)
@@ -454,11 +454,11 @@ a draft GitHub release (see the
 | [benchmarks/](docs/benchmarks/README.md) | method, release procedure, results per release |
 | [roadmap.md](docs/roadmap.md) | goals, status, known issues, roadmap |
 | [research.md](docs/research.md) | original research notes: candidates, the Stylo blocker, early measurements |
-| [index.html](docs/index.html) | the website, served by GitHub Pages from `docs/`; [samples](docs/samples) and pictures are rebuilt by `scripts/site.sh` |
+| [index.html](docs/index.html) | the [website](https://bdhtml2pdf.bahadirdogru.com), built by GitHub Pages (Jekyll) from `docs/`, with the Markdown documents in `docs/` as its pages; [samples](docs/samples) and pictures are rebuilt by `scripts/site.sh` |
 
 ## License
 
-GPL-3.0-or-later; see [LICENSE](LICENSE). The bundled libraries keep their own
+AGPL-3.0-or-later; see [LICENSE](LICENSE). The bundled libraries keep their own
 licenses (MIT, Apache-2.0, MPL-2.0); see
 [docs/architecture.md](docs/architecture.md#components-and-dependencies).
 Test fonts are under the SIL Open Font License
