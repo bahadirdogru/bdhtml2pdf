@@ -257,7 +257,7 @@ curl --data-binary @invoice.html \
       <div class="body">
         <h3>Ticket</h3>
         <p>QR codes from qrcode.js, the library e-invoice templates use. With no canvas it draws them as tables, which print as vector squares and scan.</p>
-        <div class="links"><a href="samples/ticket.pdf">PDF <span class="meta">67 KB</span></a><a href="samples/ticket.html">HTML source</a></div>
+        <div class="links"><a href="samples/ticket.pdf">PDF <span class="meta">66 KB</span></a><a href="samples/ticket.html">HTML source</a></div>
       </div>
     </article>
     <article class="sample">
@@ -309,16 +309,16 @@ curl --data-binary @invoice.html \
   <div class="section-head">
     <p class="eyebrow">Results</p>
     <h2 id="results-title">Measured, not claimed</h2>
-    <p>The same pages went through five engines with default settings on one machine with the same system packages and fonts (i7-12800H, Fedora 45, median of 10 runs, 24 November 2026). Results are read back from the PDFs; nothing is judged by eye.</p>
+    <p>The same pages went through five engines with default settings on one machine with the same system packages and fonts (i7-12800H, Fedora 45, Chromium 158.0.8127.88, median of 10 runs, 3 December 2026). Results are read back from the PDFs; nothing is judged by eye.</p>
   </div>
   <div class="charts">
     <figure class="chart">
       <figcaption><b>Memory for a one-page document</b><span>Largest process, MB. Lower is better.</span></figcaption>
       <ul class="bars">
         <li class="us"><span class="name">bdhtml2pdf</span><span class="track"><span class="bar w34"></span></span><span class="val">34 MB</span></li>
-        <li><span class="name">sghtmltopdf</span><span class="track"><span class="bar w13"></span></span><span class="val">13 MB</span></li>
+        <li><span class="name">sghtmltopdf</span><span class="track"><span class="bar w12"></span></span><span class="val">12 MB</span></li>
         <li><span class="name">wkhtmltopdf</span><span class="track"><span class="bar w40"></span></span><span class="val">40 MB</span></li>
-        <li><span class="name">Chromium</span><span class="track"><span class="bar w254"></span></span><span class="val">254 MB</span></li>
+        <li><span class="name">Chromium</span><span class="track"><span class="bar w253"></span></span><span class="val">253 MB</span></li>
         <li><span class="name">WeasyPrint</span><span class="track"><span class="bar w71"></span></span><span class="val">71 MB</span></li>
       </ul>
     </figure>
@@ -329,7 +329,7 @@ curl --data-binary @invoice.html \
         <li><span class="name">sghtmltopdf</span><span class="track"><span class="bar s13"></span></span><span class="val">13 MB</span></li>
         <li><span class="name">wkhtmltopdf</span><span class="track"><span class="bar s39"></span></span><span class="val">39 MB</span></li>
         <li><span class="name">Chromium</span><span class="track"><span class="bar s442"></span></span><span class="val">442 MB</span></li>
-        <li><span class="name">WeasyPrint</span><span class="track"><span class="bar s83"></span></span><span class="val">83 MB</span></li>
+        <li><span class="name">WeasyPrint</span><span class="track"><span class="bar s89"></span></span><span class="val">89 MB</span></li>
       </ul>
     </figure>
   </div>
@@ -347,12 +347,12 @@ curl --data-binary @invoice.html \
         <tr><th scope="row">Turkish (15)</th><td class="us">12</td><td>8</td><td>8</td><td>14</td><td>11</td></tr>
         <tr><th scope="row">Fonts (8)</th><td class="us">8</td><td>7</td><td>6</td><td>8</td><td>7</td></tr>
         <tr><th scope="row">One-page document</th><td class="us">0.07 s</td><td>0.03 s</td><td>0.25 s</td><td>0.35 s</td><td>0.47 s</td></tr>
-        <tr><th scope="row">React app with timers</th><td class="us">0.15 s</td><td>—</td><td>—</td><td>0.35 s</td><td>—</td></tr>
-        <tr><th scope="row">24-page invoice</th><td class="us">0.16 s</td><td>0.08 s</td><td>0.37 s</td><td>0.69 s</td><td>2.15 s</td></tr>
+        <tr><th scope="row">React app with timers</th><td class="us">0.15 s</td><td>—</td><td>—</td><td>0.36 s</td><td>—</td></tr>
+        <tr><th scope="row">24-page invoice</th><td class="us">0.16 s</td><td>0.09 s</td><td>0.37 s</td><td>0.69 s</td><td>2.19 s</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="muted small">bdhtml2pdf is the only engine besides Chromium that runs modern JavaScript apps and modern CSS, with about a seventh of its memory. sghtmltopdf and WeasyPrint do not support JavaScript. On static pages and on long tables, bdhtml2pdf is faster than wkhtmltopdf, Chromium and WeasyPrint; sghtmltopdf is faster still, without JavaScript. Chromium's 18–19: its <code>requestAnimationFrame</code> check passes in some runs and not in others. <a href="benchmarks/2026-11-24-i7-12800h-1.0.0.html">Full results and method</a>.</p>
+  <p class="muted small">bdhtml2pdf is the only engine besides Chromium that runs modern JavaScript apps and modern CSS, with about a seventh of its memory. sghtmltopdf and WeasyPrint do not support JavaScript. On static pages and on long tables, bdhtml2pdf is faster than wkhtmltopdf, Chromium and WeasyPrint; sghtmltopdf is faster still, without JavaScript. Chromium's 18–19: its <code>requestAnimationFrame</code> check passes in some runs and not in others. <a href="benchmarks/2026-12-03-i7-12800h-1.0.0.html">Full results and method</a>.</p>
   <div class="table-card">
     <table>
       <caption>Features at a glance</caption>
@@ -514,7 +514,7 @@ curl --data-binary @invoice.html \
   <div class="section-head">
     <p class="eyebrow">Side by side</p>
     <h2 id="chromium-title">Chromium render vs bdhtml2pdf render</h2>
-    <p>The same HTML file, printed to PDF by headless Chromium (<code>--print-to-pdf</code>, <span class="chromium-version">Chromium 157.0.8103.78</span>) and by bdhtml2pdf, both with their defaults. The first page of each PDF is rasterized at the same resolution; nothing is retouched. Small differences remain, such as where a line breaks at a hyphen.</p>
+    <p>The same HTML file, printed to PDF by headless Chromium (<code>--print-to-pdf</code>, <span class="chromium-version">Chromium 158.0.8127.88</span>) and by bdhtml2pdf, both with their defaults. The first page of each PDF is rasterized at the same resolution; nothing is retouched. Small differences remain, such as where a line breaks at a hyphen.</p>
   </div>
   <div class="compare">
     <input type="radio" name="cmp" id="cmp-arabic" checked>

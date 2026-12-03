@@ -247,11 +247,12 @@ and fulgur goes upstream as a pull request.
 
 ## Results
 
-Measured on 2026-11-24 on one machine (i7-12800H, Fedora 45) with the same
+Measured on 2026-12-03 on one machine (i7-12800H, Fedora 45, Chromium
+158.0.8127.88) with the same
 system packages and fonts for every engine. Every engine ran the same pages
 with its default settings (median of 10 runs; memory is the largest
 process's RSS, plus the whole process tree for Chromium). Copied from
-[docs/benchmarks/2026-11-24-i7-12800h-1.0.0.md](docs/benchmarks/2026-11-24-i7-12800h-1.0.0.md).
+[docs/benchmarks/2026-12-03-i7-12800h-1.0.0.md](docs/benchmarks/2026-12-03-i7-12800h-1.0.0.md).
 On a slower i7-6700 every engine takes about twice as long
 ([0.1.1 results](docs/benchmarks/2026-11-22.md)).
 
@@ -267,10 +268,10 @@ On a slower i7-6700 every engine takes about twice as long
 | Vector output (raster images on text pages) | **0** | 0 | 0 | 0 | 0 |
 | File reads and SSRF blocked (11 attacks) | **11/11** | 11/11 | 9/11 | 1/11 | 7/11 |
 | Denial-of-service cases handled (5) | **5/5** | 4/5 (no JS) | 3/5 | 3/5 | 4/5 (no JS) |
-| Typical one-page document | **0.07 s · 34 MB** | 0.03 s · 13 MB | 0.25 s · 40 MB | 0.35 s · 254 MB RSS (200 MB tree) | 0.47 s · 71 MB |
-| React app with timers | **0.15 s · 52 MB** | — | — | 0.35 s · 252 MB | — |
-| 24-page invoice | **0.16 s · 70 MB** | 0.08 s · 19 MB | 0.37 s · 47 MB | 0.69 s · 341 MB (tree) | 2.15 s · 146 MB |
-| Install size | **29 MB**, one file | 13 MB | 39 MB | 442 MB | 83 MB + Python, Pango |
+| Typical one-page document | **0.07 s · 34 MB** | 0.03 s · 12 MB | 0.25 s · 40 MB | 0.35 s · 253 MB RSS (199 MB tree) | 0.47 s · 71 MB |
+| React app with timers | **0.15 s · 52 MB** | — | — | 0.36 s · 254 MB | — |
+| 24-page invoice | **0.16 s · 70 MB** | 0.09 s · 18 MB | 0.37 s · 47 MB | 0.69 s · 348 MB (tree) | 2.19 s · 146 MB |
+| Install size | **29 MB**, one file | 13 MB | 39 MB | 442 MB | 89 MB + Python, Pango |
 
 **In short:** bdhtml2pdf is the only engine besides Chromium that runs modern
 JavaScript apps and modern CSS, with about **1/7 of Chromium's memory and

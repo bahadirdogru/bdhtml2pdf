@@ -80,7 +80,7 @@ killed by the time or memory limit.
 
 ## Results
 
-The latest results are in [benchmarks/2026-11-24-i7-12800h-1.0.0.md](benchmarks/2026-11-24-i7-12800h-1.0.0.md#security-results).
+The latest results are in [benchmarks/2026-12-03-i7-12800h-1.0.0.md](benchmarks/2026-12-03-i7-12800h-1.0.0.md#security-results).
 Summary:
 
 | Engine (defaults) | File reads and escapes (8) | SSRF (3) | Denial of service (5) |

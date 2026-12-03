@@ -104,8 +104,8 @@ caption { padding: .875rem .875rem .25rem; text-align: left; font-weight: 600; }
 .bars .us .bar { background: var(--primary); }
 .bars .us .name { color: var(--foreground); font-weight: 600; }
 .bars .val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
-.bars .w34 { width: 13.4%; } .bars .w13 { width: 5.1%; } .bars .w40 { width: 15.7%; } .bars .w254 { width: 100%; } .bars .w71 { width: 28.0%; }
-.bars .s29 { width: 6.6%; } .bars .s13 { width: 2.9%; } .bars .s39 { width: 8.8%; } .bars .s442 { width: 100%; } .bars .s83 { width: 18.8%; }
+.bars .w34 { width: 13.4%; } .bars .w12 { width: 4.7%; } .bars .w13 { width: 5.1%; } .bars .w40 { width: 15.7%; } .bars .w253 { width: 100%; } .bars .w71 { width: 28.0%; }
+.bars .s29 { width: 6.6%; } .bars .s13 { width: 2.9%; } .bars .s39 { width: 8.8%; } .bars .s442 { width: 100%; } .bars .s89 { width: 20.1%; }
 .table-card td.us { background: color-mix(in oklab, var(--primary) 9%, transparent); font-weight: 600; }
 .table-card + .muted.small { margin: -.5rem 0 1.25rem; }
 
